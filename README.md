@@ -13,7 +13,4 @@
       src="https://raw.githubusercontent.com/Epheyy/Epheyy/output/github-contribution-grid-snake.svg"
     />
   </picture>
-  <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.png" alt="3D Contribution Graph" />
-</p>
 </p>
